@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: cornsilk;
+    color: darkslategray;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: darkslategray;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.primeiro {
+    position: relative;
+}
+
+.primeiro img {
+    width: 100%;
+}
+
+#produtos {
+    padding: 20px;
+    text-align: center;
+    /*
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;*/
+    display: flex;
+
+}
+
+.produto img {
+    width: 100%;
+    height: 300px;
+}
+
+.produto {
+    position: relative;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.badge {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+.novo {
+    background-color: gold;
+}
+
+/* imagens sobrepostas */
+.sobreposicao {
+    border: solid gold 5px;
+    text-align: center;
+}
+
+.imagens {
+    position: relative;
+}
+
+footer {
+    background-color: darkslategray;
+    color: white;
+}
